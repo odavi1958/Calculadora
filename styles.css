@@ -1,9 +1,8 @@
 * {
 margin: 0;
 padding: 0;
-box-sizing:border-box;
+box-sizing: border-box;
 font-family: Arial, sans-serif;
-
 }
 
 body {
@@ -69,7 +68,7 @@ button:hover {
 .btn-equal {
     background: #28a745;
     color: #fff;
-    grid-column:span 2 ;
+    grid-column: span 2;
 }
 
 @media (max-width: 400px) {
